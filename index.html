@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Abdulkarim - </title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+    <div class="menu-icon" id="menu-icon">&#9776;</div>
+    
+    <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact me</a></li>
+    </ul>
+    
+    <button id="theme-toggle">Change mode</button>
+</div>
+    </nav>
+
+    <header id="home" class="section">
+        <h1 id="welcome-name">loading...</h1>
+        <p id="welcome-title" class="subtitle"></p>
+    </header>
+
+    <section id="about" class="section card">
+        <h2>About me</h2>
+        <p id="bio">جاري تحميل البيانات من قاعدة البيانات...</p>
+    </section>
+
+    <section id="skills" class="section card">
+        <h2>Skills</h2>
+        <ul id="skills-list">
+            <li>جاري تحميل المهارات...</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="section card">
+        <h2>Projects</h2>
+        <div id="projects-container">
+            <p>جاري تحميل المشاريع...</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section card">
+    <h2> Contact me</h2>
+    <p> Leave your informations and i will contact you as soon as possiple:</p>
+    
+    <form action="send_contact.php" method="POST" class="contact-form">
+        <div class="input-group">
+            <label>Your email :</label>
+            <input type="email" name="email" placeholder="example@mail.com" required>
+        </div>
+        <div class="input-group">
+            <label>Phone number :</label>
+            <input type="text" name="phone" placeholder="05xxxxxxxx" required>
+        </div>
+        <button type="submit" class="btn">Send </button>
+    </form>
+</section>
+
+    
+
+    <script src="scripts.js"></script>
+</body>
+</html>
